@@ -1,0 +1,14 @@
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/bin/Debug/net9.0/PruebaNox
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/bin/Debug/net9.0/PruebaNox.deps.json
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/bin/Debug/net9.0/PruebaNox.runtimeconfig.json
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/bin/Debug/net9.0/PruebaNox.dll
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/bin/Debug/net9.0/PruebaNox.pdb
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/PruebaNox.GeneratedMSBuildEditorConfig.editorconfig
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/PruebaNox.AssemblyInfoInputs.cache
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/PruebaNox.AssemblyInfo.cs
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/PruebaNox.csproj.CoreCompileInputs.cache
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/PruebaNox.dll
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/refint/PruebaNox.dll
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/PruebaNox.pdb
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/PruebaNox.genruntimeconfig.cache
+/home/nox/Documentos/javascript-c#/SC/PruebaNox/obj/Debug/net9.0/ref/PruebaNox.dll
